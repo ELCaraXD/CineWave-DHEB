@@ -23,12 +23,12 @@ if(isset($b2)){
     $linha = $resultado->fetch_assoc();
 
 	$senha_Salva = $linha['senha']; 
-	$nome_Salva = $linha['senha'];
+	$nome_Salva = $linha['nome'];
 
-	if ($senha_Salva == $senha && $senha_Salva == $senha){
+	if ($senha_Salva == $senha && $nome_Salva == $login){
 		header('Location: ../index.php');
 		$_SESSION['Logado'] = 'ok';
-		$_SESSION['Nome'] = '$login';
+		$_SESSION['Nome'] = $login;
 	}else{
 		header('Location: ../html/login.html');
 	}
