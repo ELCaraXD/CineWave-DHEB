@@ -15,8 +15,7 @@
             body{
                 font-family: 'Aliens';
 
-                height: 1366px;
-
+                min-height: 100vh;
                 background-image: url('../imgGe/backlo.png');
                 background-size: cover;
                 background-repeat: no-repeat;
