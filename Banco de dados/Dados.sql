@@ -45,3 +45,78 @@
     'Ryan Gosling, Rachel McAdams, James Garner, Gena Rowlands',
     '2004-08-13',
     'Nick Cassavetes',7.3,27.0);
+
+    INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'O Drama',
+    'Drama',
+    'Zendaya, Robert Pattinson, Alana Haim, Mamoudou Athie',
+    '2026-04-09',
+    'Kristoffer Borgli',7.5,35.0);
+
+    INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Extraordinario',
+    'Drama',
+    'Jacob Tremblay, Julia Roberts, Owen Wilson, Izabela Vidovic',
+    '2017-12-07',
+    'Stephen Chbosky',7.9,30.0);
+
+     INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Gente Grande 1',
+    'Comédia',
+    'Adam Sandler, Kevin James, Chris Rock, David Spade',
+    '2010-12-24',
+    'Dennis Dugan',6.0,20.0);
+
+    INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Gente Grande 2',
+    'Comédia',
+    'Adam Sandler, Kevin James, Chris Rock, David Spade',
+    '2013-07-12',
+    'Dennis Dugan',5.4,18.0);
+
+    INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Interestelar',
+    'Ficção científica',
+    'Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine',
+    '2013-07-12',
+    'Dennis Dugan',8.7,45.0);
+
+    INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Missão Impossível',
+    'Ação',
+    'Tom Cruise, Jon Voight, Emmanuelle Beart, Ving Rhames',
+    '1996-07-12',
+    'Brian De Palma',7.2,45.0);
+
+    INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Missao Impossivel - O Acerto Final',
+    'Ação',
+    'Tom Cruise, Hayley Atwell, Ving Rhames, Simon Pegg',
+    '2025-05-23',
+    'Christopher McQuarrie',7.7,40.0);
+
+     INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Rambo: Programado para Matar',
+    'Ação',
+    'Sylvester Stallone, Richard Crenna, Brian Dennehy, David Caruso',
+    '1982-11-06',
+    'Ted Kotcheff',7.7,45.0);
+
+     INSERT INTO filmes (nome,categoria,elenco,lancamento,direcao,avaliacao,valor) 
+  VALUES (
+    'Telefone Preto',
+    'Terror',
+    'Ethan Hawke, Mason Thames, Madeleine McGraw, Jeremy Davies',
+    '2022-07-24',
+    'Scott Derrickson',6.9,30.0);
+
+
+  
