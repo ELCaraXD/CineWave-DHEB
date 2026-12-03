@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php
 include "../app/cons.php";
 require_once "../app/DLL.php";
@@ -11,4 +12,19 @@ require_once "../app/DLL.php";
      $consulta = "UPDATE $tabela SET descricao = '$descricao' WHERE numero = $numero";
      banco($server, $user, $password, $db, $consulta);
 
+=======
+<?php
+include "../app/cons.php";
+require_once "../app/DLL.php";
+
+// quando for select
+    $sql_verifica = "SELECT * FROM acesso WHERE usuario = '$u'";
+    $resultado = banco($server, $user, $password, $db, $sql_verifica);
+    $linha = $resultado->fetch_assoc();
+  
+ //quando for os outros comandos   
+     $consulta = "UPDATE $tabela SET descricao = '$descricao' WHERE numero = $numero";
+     banco($server, $user, $password, $db, $consulta);
+
+>>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
 ?>
