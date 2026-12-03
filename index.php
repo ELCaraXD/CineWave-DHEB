@@ -20,13 +20,8 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                 font-style: normal;
             }
             body{
-<<<<<<< HEAD
                 min-height: 100vh;
                 height: 3072px;
-=======
-                height: 1536px;
-
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
                 background-image: url('html/imgGe/backHome.png');
                 background-size: cover;
                 background-repeat: no-repeat;
@@ -69,11 +64,7 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                 background-color: transparent;
                 backdrop-filter: blur(25px);
                 
-<<<<<<< HEAD
                 color: white;
-=======
-                color: black;
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
                 transition: width 1s, height 1s;
             }
             #nav:hover{
@@ -116,7 +107,6 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                 width: 6%;
             }
 
-<<<<<<< HEAD
             #baldeCategs{
                 position: absolute;
                 display: flex;
@@ -129,8 +119,6 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                 font-size: xx-large;
                 font-family: "Aliens";
             }
-=======
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
             .Categs{
                 font-size: xx-large;
                 font-family: "Aliens";
@@ -141,10 +129,6 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                 background-position: center;
 
                 position: relative;
-<<<<<<< HEAD
-=======
-                top: 50%;
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
                 display: flex;
 
                 border-radius: 20px 20px 20px 20px ;
@@ -156,11 +140,7 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                 margin-top: 2%;
 
                 width: 80%;
-<<<<<<< HEAD
                 height: 8%;
-=======
-                height: 3%;
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
                 
                 background-color: black;
                 color: white;
@@ -170,11 +150,7 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                 transition: height 1.5s;
             }
             .Categs:hover{
-<<<<<<< HEAD
                 height: 35%;
-=======
-                height: 22%;
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
             }
             
             .Mold{
@@ -209,7 +185,6 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
             <!-- lugar para colocar os filmes por categoria-->
             <!-- cada "<a href>" serve para transformar a capa do filme em botao assim redirecionando para o filme -->
             <!-- o ' class="Mold" ' serve para todas as capas terem as mesmas caracteristicas so lembra da calculadora e os botoes  -->
-<<<<<<< HEAD
             <div id="baldeCategs">
                 Categorias
                 <div class="Categs" style="background-image: url('html/imgGe/drama.png');">
@@ -254,50 +229,6 @@ session_start();  //Iniciando a sessao para conferir se o usuario esta logado ou
                     <a href="html/filmes/cmh10.html" class="Mold" style="background-image: url(html/Capas/Ch10.png); left: 70%;  "></a>
                 </div>
             </div>
-=======
-            <div class="Categs" style="background-image: url('html/imgGe/drama.png');">
-                Drama
-                <a href="html/filmes/drama.html" class="Mold" style="background-image: url(html/Capas/Dram.png); left: 20%; "></a>        
-
-                <a href="html/filmes/extra.html" class="Mold" style="background-image: url(html/Capas/Extr.png); left: 60%;"></a>        
-            </div>
-
-            <div class="Categs" style="background-image: url('html/imgGe/comedia.png');">
-                Comedia
-                <a href="html/filmes/Gent.html" class="Mold" style="background-image: url(html/Capas/Gent1.png);  "></a>        
-                <a href="html/filmes/Ace.html" class="Mold" style="background-image: url(html/Capas/Ace.png); left: 40%; top: 40px;"></a>        
-                <a href="html/filmes/Gent2.html" class="Mold" style="background-image: url(html/Capas/Gent2.png); left: 70%;  "></a>
-            
-            </div>
-
-            <div class="Categs" style="background-image: url('html/imgGe/acao.png');">
-                Acao
-                <a href="html/filmes/Missa1.html" class="Mold" style="background-image: url(html/Capas/Miss1.png);  "></a>        
-                <a href="html/filmes/Rambo.html" class="Mold" style="background-image: url(html/Capas/Rambo.png); left: 40%; top: 40px;"></a>        
-                <a href="html/filmes/Missa2.html" class="Mold" style="background-image: url(html/Capas/Miss2.png); left: 70%;  "></a>
-            </div>
-
-            <div class="Categs" style="background-image: url('html/imgGe/terror.png');">
-                Terror
-                <a href="html/filmes/anna.html" class="Mold" style="background-image: url(html/Capas/Anna.png); left: 20%; "></a>        
-                    
-                <a href="html/filmes/tele.html" class="Mold" style="background-image: url(html/Capas/TePr.png); left: 60%;"></a>    
-            </div>
-
-            <div class="Categs" style="background-image: url('html/imgGe/fic.png');">
-                Ficcao Cientifica  
-                <a href="html/filmes/inter.html" class="Mold" style="background-image: url(html/Capas/Inter.png);  "></a>        
-                <a href="html/filmes/2001.html" class="Mold" style="background-image: url(html/Capas/2001.png); left: 40%; top: 40px;"></a>        
-                <a href="html/filmes/derv.html" class="Mold" style="background-image: url(html/Capas/Devor.png); left: 70%;  "></a>
-            </div>
-
-            <div class="Categs" onclick="atv(this)" style="background-image: url('html/imgGe/roman.png');">
-                Romance        
-                <a href="html/filmes/diar.html" class="Mold" style="background-image: url(html/Capas/Diar.png); left: 40%; top: 40px;"></a>        
-                <a href="html/filmes/cmh10.html" class="Mold" style="background-image: url(html/Capas/Ch10.png); left: 70%;  "></a>
-            </div>
-
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
             
             
 

@@ -34,11 +34,7 @@
             body{
                 height: 1535px;
 
-<<<<<<< HEAD
                 background-image: url('imgGe/usuBack.png');
-=======
-                background-image: url('imgGe/usuBack.svg');
->>>>>>> d3c7b7119f83927404a77d5351d7c643ac0dfd43
                 background-size: cover;
                 background-repeat: no-repeat;
                 background-position: top;
