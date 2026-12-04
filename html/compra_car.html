@@ -179,14 +179,11 @@
 
             <!-- guarda essas infos nao servem pra nada ja que so apaga os filmes -->
             <!-- porem esta funcioando -->
-            <form method = 'Post' action = '../php/ApagarFilmes.php'> <!-- chama o php de apagar os filmes -->
+            <form method = 'Post' action = '../php/register2.php'> <!-- chama o php de apagar os filmes -->
                 Nome Completo: <br/><input type = 'text' name = 'Nome' id="nome"><br/>
+                email: <br/><input type = 'text' name = 'email'><br/>
                 CPF: <br/><input type = 'text'  name = 'CPF' maxlength="14" id="cpf"><br/>
                 Endereço: <br/><input  type = 'text'  name = 'End'><br/>
-                Bairro: <br/><input  type = 'text'  name = 'Bair'><br/>
-                Cidade: <br/><input  type = 'text'  name = 'Cid'><br/>
-                Estado: <br/><input  type = 'text'  name = 'Est' id="estado" maxlength="2"><br/>
-                CEP: <br/><input  type = 'text'  name = 'CEP' id="cep" maxlength="9"><br/>
                 <div id="pix"></div>
                 <button type="submit" class="bot" value = 'salvar' name = 'b1'>Compra</button><br/>
             </form>

@@ -2,7 +2,7 @@
 
     //inicio a sessao
     session_start();
-    
+    $val_car = 0;
     //pergunta se o cara ta logado ou nao
     //faz isso pq pode ser que ele venha pra ca sem ta logado
     //e se isso acontecer ele vai pra aba de login
@@ -13,6 +13,36 @@
     }else{
         echo "";
     }
+
+    $val_car = 0;
+
+$filmes = [
+    'cmh10' => 27,
+    'Hate' => 0,
+    'Odise' => 33,
+    'Ace' => 25,
+    'Truman' => 0,
+    'Anna' => 18,
+    'Derv' => 37,
+    'Diar' => 27,
+    'Drama' => 35,
+    'Extra' => 30,
+    'Gent' => 20,
+    'Gent2' => 18,
+    'Inter' => 45,
+    'Missa' => 45,
+    'Missa2' => 40,
+    'Rambo' => 45,
+    'Tele' => 30
+];
+
+foreach ($filmes as $nome => $preco) {
+    if (isset($_SESSION[$nome]) && $_SESSION[$nome] == 'ok') {
+        $val_car += $preco;
+    }
+}
+
+$_SESSION['val_car'] = $val_car;
 ?>
 <html>
     <head>
@@ -211,7 +241,7 @@
                 margin-top: 5px;
 
                 width: 20%;
-                height: 170%;
+                height: 120%;
 
                 border: 10px;
                 border-style: double;
