@@ -140,6 +140,7 @@ $_SESSION['val_car'] = $val_car;
             }
 
             #Apag{
+                color: white;
                 font-family: 'Aliens';
                 font-size: 14px;
 
@@ -174,6 +175,7 @@ $_SESSION['val_car'] = $val_car;
             }
 
             #moldUsu{
+                color: white;
                 font-family: 'Aliens';
                 font-size: 40px;
 
@@ -199,6 +201,7 @@ $_SESSION['val_car'] = $val_car;
                 box-shadow: 3px 3px 10px black;
             }
             .moldCat{
+                color: white;
                 font-family: 'Decohead';
                 font-size: 40px;
                 position: relative;
@@ -227,6 +230,7 @@ $_SESSION['val_car'] = $val_car;
                 transition: height 1s, width 1s;
             }
             .moldFilmes{
+                color: white;
                 font-family: 'Decohead';
                 font-size: 40px;
                 
@@ -263,6 +267,7 @@ $_SESSION['val_car'] = $val_car;
                 width: 40%;
             }
             .Mold{
+                color: white;
                 cursor:pointer;
 
                 width: 216px;
