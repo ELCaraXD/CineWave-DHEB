@@ -27,7 +27,7 @@ CREATE TABLE compra (
     filmes INTEGER,
     forma_pagamento VARCHAR(100),
     fk_usuario_id int,
-    CPF VARCHAR(14) NOT NULL UNIQUE,
+    CPF VARCHAR(14) NOT NULL,
     endereco VARCHAR(354)
 );
 
