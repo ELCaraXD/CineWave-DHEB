@@ -4,9 +4,9 @@ CREATE DATABASE CineDHEB;
 USE CineDHEB;
 
 CREATE TABLE usuario (
-    nome VARCHAR(100) PRIMARY KEY,
-    senha VARCHAR(100),
-    id INTEGER
+    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    senha VARCHAR(255) NOT NULL
 );
 
 CREATE TABLE filmes (
@@ -15,7 +15,7 @@ CREATE TABLE filmes (
     elenco VARCHAR(250),
     lancamento DATE,
     direcao VARCHAR(100),
-    avaliacao DECIMAL(10,2)
+    avaliacao DECIMAL(10,2),
     valor DECIMAL(10,2)
 );
 
@@ -26,7 +26,9 @@ CREATE TABLE compra (
     datahora DATE,
     filmes INTEGER,
     forma_pagamento VARCHAR(100),
-    fk_usuario_nome VARCHAR(100)
+    fk_usuario_id int,
+    CPF VARCHAR(14) NOT NULL UNIQUE,
+    endereco VARCHAR(354)
 );
 
 CREATE TABLE carrinho (
@@ -47,8 +49,8 @@ CREATE TABLE compoem_o (
 );
  
 ALTER TABLE compra ADD CONSTRAINT FK_compra_2
-    FOREIGN KEY (fk_usuario_nome)
-    REFERENCES usuario (nome)
+    FOREIGN KEY (fk_usuario_id)
+    REFERENCES usuario (id)
     ON DELETE CASCADE;
  
 ALTER TABLE pertencem_a__filmes_compra_carrinho ADD CONSTRAINT FK_pertencem_a__filmes_compra_carrinho_1
@@ -196,9 +198,3 @@ ALTER TABLE compoem_o ADD CONSTRAINT FK_compoem_o_2
     'Ethan Hawke, Mason Thames, Madeleine McGraw, Jeremy Davies',
     '2022-07-24',
     'Scott Derrickson',6.9,30.0);
-
-
-  
-SELECT * FROM usuario WHERE nome = '$login' and senha = '$senha'
-INSERT INTO usuario (nome, senha) values ('$login','$senha')
-SELECT nome,avaliacao from filmes where avaliacao > 7.0
